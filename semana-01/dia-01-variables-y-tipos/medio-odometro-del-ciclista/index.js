@@ -17,9 +17,12 @@ function minutosAHoras(minutos){
 
 function velocidadPromedio(kilometros, minutos){
     const convertirHora = minutos / 60;
+    if(convertirHora === 0){
+        return `Velocidad: 0 km/h`;
+    }
     const calcularVelocidad = (kilometros / convertirHora).toFixed(1);
 
-    return`Velocidad: ${calcularVelocidad} km/h`
+    return `Velocidad: ${calcularVelocidad} km/h`
 }
 
 
