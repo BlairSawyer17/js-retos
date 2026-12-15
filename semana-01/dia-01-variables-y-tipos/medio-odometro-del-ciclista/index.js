@@ -1,5 +1,13 @@
-const km = 0;
-const minutos = 45;
+const km = 1;
+const minutos = 45.5;
+
+if(km < 0){
+    return console.log("Los kilometros ingresados no pueden ser menores a 0");
+}
+
+if(minutos < 0 || !Number.isInteger(minutos)){
+    return console.log("Los minutos no pueden ser menores a 0 y/o no pueden ser decimales.");
+}
 
 
 function kilometrosAMillas(kilometros){
