@@ -88,15 +88,18 @@ Entrada mes = 2, año = 2024 -> 29
 
 ## Tabla de pruebas
 
-| Mes | Año | ¿Es bisiesto? | Resultado esperado | Resultado obtenido |
-| --- | --- | --- | --- | --- |
-| 2 | 2024 | Sí | 29 días | 29 días |
-| 2 | 2025 | No | 28 días | 28 días |
-| 1 | 2026 | No | 31 días | 31 días |
-| 4 | 2026 | No | 30 días | 30 días |
-| 13 | 2026 | No aplica | Error: mes fuera de rango | Error: mes fuera de rango |
-| 2 | 1900 | No | 28 días | 28 días |
-| 2 | 2000 | Sí | 29 días | 29 días |
+| Mes | Año | Resultado esperado | Resultado obtenido |
+| --- | --- | --- | --- |
+| 2 | 2024 | 29 días (bisiesto) | 29 días |
+| 2 | 1900 | 28 días (divisible entre 100, pero no entre 400) | 28 días |
+| 2 | 2000 | 29 días (divisible entre 400) | 29 días |
+| 11 | 2026 | 30 días | 30 días |
+| 13 | 2026 | Entrada inválida: el mes debe estar entre 1 y 12 | Entrada inválida: el mes debe estar entre 1 y 12 |
+| "abc" | 2026 | Entrada inválida: el mes debe ser un número | Entrada inválida: el mes debe ser un número |
+| 1 | 2026 | 31 días | 31 días |
+| 6 | 2024 | 30 días | 30 días |
+
+
 
 ## Complejidad temporal y espacial
 
