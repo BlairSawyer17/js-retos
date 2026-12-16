@@ -1,4 +1,4 @@
-const monto = 187000;
+const monto = 0;
 let totalPiezas = 0;
 
 const V_100 = 100_000;
@@ -10,6 +10,16 @@ const V_2 = 2_000;
 const V_1 = 1_000;
 
 let restante = monto;
+
+if(monto < 0){
+    return console.log("El monto no puede ser menor a 0");
+}
+if(!Number.isInteger(monto)){
+    return console.log("El monto debe ser un número entero");
+}
+if(!(monto % 1000)){
+    return console.log("El monto debe ser multiplo de 1000");
+}
 
 const b100 = Math.floor(restante/100000);
 restante %= V_100;
