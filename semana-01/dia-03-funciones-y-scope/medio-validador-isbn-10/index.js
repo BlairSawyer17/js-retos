@@ -30,12 +30,13 @@ function esIsbn10Valido(isbn) {
 
     let suma = 0;
     for (let i = 0; i < 10; i++) {
+        const valor = valorCaracter(isbn[i], i);
         
-        if (valorCaracter(isbn[i], i) === null) {
+        if (valor === null) {
             return false;
-        }else{
-            suma += valorCaracter(isbn[i], i) * (10 - i);
         }
+
+        suma += valor * (10 - i);
 
     }
 
